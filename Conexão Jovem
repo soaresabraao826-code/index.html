@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conexão Jovem</title>
+
+  <!-- CSS separado -->
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f6f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #4CAF50, #2E8B57);
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #333;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background: #4CAF50;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    article {
+      background: white;
+      margin-bottom: 20px;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    article h2 {
+      color: #2E8B57;
+      margin-bottom: 10px;
+    }
+
+    article p {
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background: #2E8B57;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+
+    img {
+      width: 100%;
+      border-radius: 8px;
+      margin-top: 10px;
+    }
+
+    .btn-topo {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      padding: 12px 16px;
+      background: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 50%;
+      font-size: 20px;
+      cursor: pointer;
+      display: none;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    }
+
+    .btn-topo:hover {
+      background: #2E8B57;
+    }
+
+    .nomes {
+      margin-top: 10px;
+      font-size: 0.9em;
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Cabeçalho -->
+  <header>
+    <h1>Conexão Jovem</h1>
+    <p>Um espaço digital para cultura, saúde mental e educação</p>
+  </header>
+
+  <!-- Menu -->
+  <nav>
+    <a href="#cultura">Cultura</a>
+    <a href="#saude">Saúde Mental</a>
+    <a href="#educacao">Educação</a>
+    <a href="#diversao">Diversão</a>
+  </nav>
+
+  <!-- Conteúdo -->
+  <main>
+    <article id="cultura">
+      <h2>Cultura Jovem</h2>
+      <p>Notícias sobre música, cinema, arte e eventos culturais da comunidade.</p>
+      <a href="https://www.cultura.gov.br" target="_blank">Visite o Ministério da Cultura</a>
+    </article>
+
+    <article id="saude">
+      <h2>Saúde Mental</h2>
+      <p>
+        A saúde mental é fundamental para o bem-estar dos jovens. 
+        Aqui você encontra dicas de autocuidado, informações sobre como lidar com a ansiedade, 
+        depressão e estresse, além de orientações para buscar apoio profissional quando necessário.
+      </p>
+      <p>
+        Lembre-se: cuidar da mente é tão importante quanto cuidar do corpo. 
+        Conversar com amigos, praticar atividades físicas e reservar momentos de lazer 
+        são formas simples de manter a mente saudável.
+      </p>
+    </article>
+
+    <article id="educacao">
+      <h2>Educação e Tecnologia</h2>
+      <p>Conteúdos sobre inovação, ferramentas digitais e aprendizado online.</p>
+      <img src="educacao.jpg" alt="Estudantes aprendendo com computadores">
+    </article>
+
+    <article id="diversao">
+      <h2>Diversão</h2>
+      <p>Jogos, esportes e atividades recreativas para integração da comunidade escolar.</p>
+    </article>
+  </main>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>Conexão Jovem © 2025 - Todos os direitos reservados</p>
+    <p>Domínio: www.conexaoJovem.com.br</p>
+    <div class="nomes">
+      <strong>Integrantes:</strong> Israel, Caum, Caique, Alefe, Issac, Gustavo, Francisco, Kevim
+    </div>
+  </footer>
+
+  <!-- Botão para voltar ao topo -->
+  <button class="btn-topo" id="btnTopo">↑</button>
+
+  <!-- JavaScript -->
+  <script>
+    const btnTopo = document.getElementById("btnTopo");
+
+    window.onscroll = () => {
+      if (document.documentElement.scrollTop > 200) {
+        btnTopo.style.display = "block";
+      } else {
+        btnTopo.style.display = "none";
+      }
+    };
+
+    btnTopo.onclick = () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+  </script>
+
+</body>
+</html>
